@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Н.О.С.К. — Стиралка (покадровая анимация)</title>
+<link rel="stylesheet" href="stylesheets/style.css">
+</head>
+<body>
+<main class="window">
+  <header class="titlebar">
+    <span class="titlebar__logo">Н.О.С.К.</span>
+    <span class="titlebar__live"><b class="dot">●</b> LIVE 02:47</span>
+    <span class="titlebar__buttons" aria-hidden="true"><i>_</i><i>□</i><i>✕</i></span>
+  </header>
+
+  <section class="stage" aria-label="Барабан стиральной машины с одеждой внутри">
+    <div class="water" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <p>ВОДА</p>
+    </div>
+
+    <div class="drum-box">
+      <i class="corner corner--tl"></i><i class="corner corner--tr"></i>
+      <i class="corner corner--bl"></i><i class="corner corner--br"></i>
+      <p class="rpm">ОБОРОТЫ<br><span class="rpm__win"><span class="rpm__strip"><b>400</b><b>500</b><b>600</b><b>700</b><b>800</b><b>900</b><b>1000</b><b>1100</b><b>1200</b><b>1300</b><b>1400</b><b>1500</b><b>1600</b></span></span></p>
+      <!-- покадровая анимация: 12 кадров барабана в одном спрайте -->
+      <div class="drum" role="img" aria-label="Барабан крутится"></div>
+      <p class="temp">ТЕМП <span>30°</span></p>
+    </div>
+
+    <div class="dial">
+      <p class="dial__label">МОЩНОСТЬ ОТЖИМА</p>
+      <svg class="dial__svg" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 -6 250 222" ><defs><pattern id="dp" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="1.6" height="1.6" fill="#ECE6DC"></rect></pattern></defs><path  opacity="1" d="M106.0 22.1A88 88 0 0 1 121.2 20.1L121.9 37.1A71 71 0 0 0 109.6 38.7Z" fill="#ECE6DC"></path><path  opacity="1" d="M84.4 29.9A88 88 0 0 1 98.5 24.1L103.6 40.3A71 71 0 0 0 92.2 45.0Z" fill="#ECE6DC"></path><path  opacity="1" d="M65.5 43.1A88 88 0 0 1 77.7 33.8L86.9 48.1A71 71 0 0 0 77.0 55.7Z" fill="#ECE6DC"></path><path  opacity="1" d="M50.8 60.7A88 88 0 0 1 60.1 48.5L72.7 60.0A71 71 0 0 0 65.1 69.9Z" fill="url(#dp)"></path><path  opacity="1" d="M41.1 81.5A88 88 0 0 1 46.9 67.4L62.0 75.2A71 71 0 0 0 57.3 86.6Z" fill="url(#dp)"></path><path  opacity="1" d="M37.1 104.2A88 88 0 0 1 39.1 89.0L55.7 92.6A71 71 0 0 0 54.1 104.9Z" fill="url(#dp)"></path><path  opacity="1" d="M39.1 127.0A88 88 0 0 1 37.1 111.8L54.1 111.1A71 71 0 0 0 55.7 123.4Z" fill="url(#dp)"></path><path  opacity="1" d="M46.9 148.6A88 88 0 0 1 41.1 134.5L57.3 129.4A71 71 0 0 0 62.0 140.8Z" fill="url(#dp)"></path><path  opacity="1" d="M60.1 167.5A88 88 0 0 1 50.8 155.3L65.1 146.1A71 71 0 0 0 72.7 156.0Z" fill="url(#dp)"></path><path  opacity="1" d="M77.7 182.2A88 88 0 0 1 65.5 172.9L77.0 160.3A71 71 0 0 0 86.9 167.9Z" fill="#333"></path><path  opacity="1" d="M98.5 191.9A88 88 0 0 1 84.4 186.1L92.2 171.0A71 71 0 0 0 103.6 175.7Z" fill="#333"></path><path  opacity="1" d="M121.2 195.9A88 88 0 0 1 106.0 193.9L109.6 177.3A71 71 0 0 0 121.9 178.9Z" fill="#333"></path><path  opacity=".55" d="M144.0 193.9A88 88 0 0 1 128.8 195.9L128.1 178.9A71 71 0 0 0 140.4 177.3Z" fill="#333"></path><path  opacity=".55" d="M165.6 186.1A88 88 0 0 1 151.5 191.9L146.4 175.7A71 71 0 0 0 157.8 171.0Z" fill="#333"></path><path  opacity=".55" d="M184.5 172.9A88 88 0 0 1 172.3 182.2L163.1 167.9A71 71 0 0 0 173.0 160.3Z" fill="#333"></path><path  opacity=".55" d="M199.2 155.3A88 88 0 0 1 189.9 167.5L177.3 156.0A71 71 0 0 0 184.9 146.1Z" fill="#770900"></path><path  opacity=".55" d="M208.9 134.5A88 88 0 0 1 203.1 148.6L188.0 140.8A71 71 0 0 0 192.7 129.4Z" fill="#8B0B00"></path><path  opacity=".55" d="M212.9 111.8A88 88 0 0 1 210.9 127.0L194.3 123.4A71 71 0 0 0 195.9 111.1Z" fill="#9F0E00"></path><path  opacity=".55" d="M210.9 89.0A88 88 0 0 1 212.9 104.2L195.9 104.9A71 71 0 0 0 194.3 92.6Z" fill="#B31000"></path><path  opacity=".55" d="M203.1 67.4A88 88 0 0 1 208.9 81.5L192.7 86.6A71 71 0 0 0 188.0 75.2Z" fill="#C71300"></path><path  opacity=".55" d="M189.9 48.5A88 88 0 0 1 199.2 60.7L184.9 69.9A71 71 0 0 0 177.3 60.0Z" fill="#DB1500"></path><path  opacity=".55" d="M172.3 33.8A88 88 0 0 1 184.5 43.1L173.0 55.7A71 71 0 0 0 163.1 48.1Z" fill="#ECE6DC"></path><path  opacity=".55" d="M151.5 24.1A88 88 0 0 1 165.6 29.9L157.8 45.0A71 71 0 0 0 146.4 40.3Z" fill="#ECE6DC"></path><path  opacity="1" d="M128.8 20.1A88 88 0 0 1 144.0 22.1L140.4 38.7A71 71 0 0 0 128.1 37.1Z" fill="#ECE6DC"></path><circle cx="125" cy="108" r="58" fill="#0B0B0B" stroke="#ECE6DC" stroke-width="4"></circle><circle cx="125" cy="108" r="49" fill="none" stroke="#ECE6DC" stroke-width="1.2" stroke-dasharray="1 3"></circle><g class="dial__hand"><rect x="85" y="96" width="80" height="24" rx="12" fill="#ECE6DC"></rect><circle cx="97" cy="108" r="5" fill="#0B0B0B"></circle><circle cx="153" cy="108" r="6" fill="#E51700"></circle></g></svg>
+      <p class="dial__foot"><span>АВТО</span><span class="dial__max">MAX</span></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer__title">Статистика аномалий</p>
+    <p class="footer__note">Барабан · 12 кадров · разгон от регулятора</p>
+  </footer>
+</main>
+</body>
+</html>

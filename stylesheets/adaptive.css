@@ -1,0 +1,21 @@
+/* Планшет */
+@media (max-width:1199px){:root{--u:3px}}
+/* Телефон */
+@media (max-width:599px){
+  :root{--u:2px}
+  body{padding:calc(var(--u)*4)}
+  .stage{gap:calc(var(--u)*4);padding:calc(var(--u)*6) calc(var(--u)*4)}
+  .titlebar__live{display:none}
+  .footer{flex-direction:column;align-items:flex-start}
+}
+/* Регулятор под барабаном на планшете и телефоне */
+@media (max-width:1199px){
+  .stage{flex-wrap:wrap}
+  .drum-box{flex:1 1 60%}
+  .dial{width:100%;flex-direction:row;align-items:center;flex-wrap:wrap;justify-content:space-between}
+  .dial__svg{width:calc(var(--u)*70)}
+}
+@media (max-width:599px){
+  .dial{flex-direction:column;align-items:stretch}
+  .dial__svg{width:80%;margin:0 auto}
+}
